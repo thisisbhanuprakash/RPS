@@ -1,0 +1,80 @@
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: rgb(213, 250, 250);
+}
+#main{
+    background-color: rgb(109, 109, 233);
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+}
+#rock,#paper,#scissors{
+    background-color: burlywood;
+    height: 200px;
+    width:  200px;
+    margin: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: end;
+    flex-direction: column;
+}
+#btn1,#btn2,#btn3{
+    margin: 10px;
+    height: 30px;
+    width: 80px;
+    background-color: darkgray;
+    border-radius: 5px;
+}
+
+#img1{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-zn96XuiYHM9mwHS9pK7hg_tvwK6-iNAgkw&s);
+    background-repeat: no-repeat; /* Prevents the image from tiling */
+    background-position: center;  /* Centers the image horizontally and vertically */
+    background-size: cover;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 30px;
+    border-radius: 50%;
+}
+#img2{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdcNjyxu3LO-GkStXP78Kd7LUhUB7n27NTzA&s);
+    background-repeat: no-repeat; /* Prevents the image from tiling */
+    background-position: center;  /* Centers the image horizontally and vertically */
+    background-size: cover;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 30px;
+    border-radius: 50%;
+}
+#img3{
+    background-image: url(https://i.pinimg.com/474x/67/eb/fd/67ebfd32e898b4ec3ae4e59ae33832c8.jpg);
+    background-repeat: no-repeat; /* Prevents the image from tiling */
+    background-position: center;  /* Centers the image horizontally and vertically */
+    background-size: cover;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 30px;
+    border-radius: 50%;
+}
+#rbox{
+    width: 250px;
+    height: 60px;
+    background-color: rgb(117, 215, 117);
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+}
+
+#result{
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: end;
+    flex-direction: column;
+}
+
